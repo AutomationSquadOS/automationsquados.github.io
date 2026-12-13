@@ -1,0 +1,21 @@
+title: Automation Squad
+description: >-
+  Practical AI automation workflows, agent playbooks and build notes from Automation Squad.
+url: "https://automationsquados.github.io"
+baseurl: ""
+author: Automation Squad
+lang: en
+theme: minima
+permalink: /:title/
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+minima:
+  social_links:
+    - { platform: github, user_url: "https://github.com/AutomationSquadOS" }
+    - { platform: youtube, user_url: "https://www.youtube.com/@automationsquad" }
+header_pages:
+  - about.md
+exclude:
+  - README.md
